@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Platformer (Mario-like) / 横版跳跃</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <h1>横版跳跃（Mario-like）</h1>
+      <div class="stats">
+        <span>分数：<b id="score">0</b></span>
+        <span>生命：<b id="lives">3</b></span>
+        <span>关卡：<b id="level">1</b></span>
+      </div>
+    </header>
+
+    <section class="board">
+      <canvas id="game" width="960" height="540"></canvas>
+      <div class="hint">
+        <div><b>操作</b></div>
+        <div>← → / A D：移动</div>
+        <div>↑ / W / Space：跳跃</div>
+        <div>P：暂停</div>
+        <div>R：重开本关</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="btnPause">暂停</button>
+      <button id="btnRestart">重开</button>
+      <span class="note">纯前端：GitHub Pages 可直接运行。</span>
+    </footer>
+  </main>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
